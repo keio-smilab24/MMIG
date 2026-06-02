@@ -1,0 +1,16 @@
+python main.py \
+--mode third \
+--train_json_file ltrrie_fc/hm3d_fc/json/blip-train.json \
+--eval_json_file ltrrie_fc/hm3d_fc/json/blip-validate.json \
+--root_dir ltrrie_fc/hm3d_fc \
+--pretrained_model_path XXXX \
+--model_path ltrrie_fc/hm3d_fc/ltrrie_model/ \
+--num_epochs 5 \
+--batch_size 2 \
+--learning_rate 0.0000005 \
+--clip_use True \
+--dino_use False \
+--llava_use False \
+--detic_use True \
+--embeddings_use True \
+--wandb True
